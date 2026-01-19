@@ -1,16 +1,50 @@
-## Hi there 👋
+# 👋 Hi, I'm Harik
 
-<!--
-**Harik002/Harik002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Cybersecurity Student | Ethical Hacking & Defensive Security  
+🛡️ Interested in Network Security, Web Security & Threat Intelligence  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔐 About Me
+I am a cybersecurity student focused on practical, hands-on learning.  
+I enjoy building security tools, analyzing vulnerabilities, and understanding how real-world attacks and defenses work.
+
+I believe in **learning by building**, not just theory.
+
+---
+
+## 🧰 Skills & Tools
+- 🔹 Networking: TCP/IP, DNS, HTTP/HTTPS
+- 🔹 Security Concepts: CIA Triad, OWASP Top 10
+- 🔹 Tools: Nmap, Wireshark, Burp Suite (learning)
+- 🔹 Programming: Python, Bash
+- 🔹 Platforms: Linux, GitHub, Firebase
+
+---
+
+## 📂 Featured Projects
+🔸 **TACTIS** – Tactical Alert & Command Threat Intelligence System  
+🔸 **copbot** – Automation / monitoring assistant  
+
+
+(Each project includes documentation and future improvements)
+
+---
+
+## 📘 Currently Learning
+- Web Application Security
+- Network Traffic Analysis
+- Secure System Design
+- SOC & Blue Team fundamentals
+
+---
+
+## ⚠️ Ethical Notice
+All projects and scripts are created for **educational purposes only**  
+and should be used **only in authorized environments**.
+
+---
+
+## 📈 Goal
+To become a skilled cybersecurity professional with strong practical experience  
+and contribute to secure systems and open-source security projects.
